@@ -8,3 +8,6 @@ output/
 *.blend1
 .DS_Store
 .vite/
+
+.vercel
+.env*

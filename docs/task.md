@@ -35,8 +35,8 @@ Dokumen ini memuat hasil audit menyeluruh terhadap kode sumber, aset, kualitas, 
 | 6 | Sistem penyimpanan lokal (`localStorage`), checkpoint otomatis & pemilihan misi | Done | P0 (Kritis) | Phase 1: Foundation & v1.0 |
 | 7 | Pengujian otomatis Playwright (playthrough penuh, kontrol sentuh/gamepad, benchmark FPS) | Done | P0 (Kritis) | Phase 1: Foundation & v1.0 |
 | 8 | Penyusunan dokumentasi standar industri (`README.md` + screenshot, `CHANGELOG.md`, `AGENTS.md`, `task.md`) | Done | P0 (Kritis) | Phase 1: Foundation & v1.0 |
-| 9 | Publikasi repositori ke GitHub (`tamaproject360/toy-heroes`) & deploy produksi Vercel (`toyheroes.vercel.app`) | In Progress | P0 (Kritis) | Phase 1: Foundation & v1.0 |
-| 10 | Tambah `vercel.json` untuk header MIME (`.ktx2`, `.wasm`, `.glb`), caching aset immutable & CSP aman | Todo | P1 (Tinggi) | Phase 2: Stabilisasi & Kompatibilitas |
+| 9 | Publikasi repositori ke GitHub (`tamaproject360/toy-heroes`) & deploy produksi Vercel (`toyheroes.vercel.app`) | Done | P0 (Kritis) | Phase 1: Foundation & v1.0 |
+| 10 | Tambah `vercel.json` untuk header MIME (`.ktx2`, `.wasm`, `.glb`) & caching aset immutable | Done | P1 (Tinggi) | Phase 2: Stabilisasi & Kompatibilitas |
 | 11 | Tangani event `webglcontextlost` dan `webglcontextrestored` secara graceful di `src/cinema.ts` | Todo | P1 (Tinggi) | Phase 2: Stabilisasi & Kompatibilitas |
 | 12 | Verifikasi & perbaikan kompatibilitas lintas browser (Firefox desktop, Safari macOS, Safari iOS, Chrome Android fisik) | Todo | P1 (Tinggi) | Phase 2: Stabilisasi & Kompatibilitas |
 | 13 | Perbaiki orientasi layar sentuh: tampilkan prompt ramah untuk memutar perangkat ke lanskap saat potret | Todo | P1 (Tinggi) | Phase 2: Stabilisasi & Kompatibilitas |
@@ -71,10 +71,10 @@ Dokumen ini memuat hasil audit menyeluruh terhadap kode sumber, aset, kualitas, 
 
 | Phase | Fokus Utama | Selesai | Sedang Berjalan | Belum Mulai | Total |
 | --- | --- | :---: | :---: | :---: | :---: |
-| **Phase 1** | Foundation & Rilis v1.0 | 8 | 1 | 0 | **9** |
-| **Phase 2** | Stabilisasi & Kompatibilitas Lintas Browser | 0 | 0 | 7 | **7** |
+| **Phase 1** | Foundation & Rilis v1.0 | 9 | 0 | 0 | **9** |
+| **Phase 2** | Stabilisasi & Kompatibilitas Lintas Browser | 1 | 0 | 6 | **7** |
 | **Phase 3** | Performa, Optimasi Aset & PWA | 0 | 0 | 5 | **5** |
 | **Phase 4** | Audio, Narasi & Aksesibilitas | 0 | 0 | 5 | **5** |
 | **Phase 5** | Ekspansi Gameplay & Konten Replay | 0 | 0 | 7 | **7** |
 | **Phase 6** | DevOps, Unit Testing & Observability | 0 | 0 | 4 | **4** |
-| **Total** | | **8** | **1** | **28** | **37** |
+| **Total** | | **10** | **0** | **27** | **37** |

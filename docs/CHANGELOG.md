@@ -14,7 +14,7 @@ Format mengacu pada [Keep a Changelog](https://keepachangelog.com/id/1.1.0/), da
 - Menambahkan `docs/CHANGELOG.md` untuk pelacakan riwayat perubahan terstruktur.
 - Menambahkan `AGENTS.md` sebagai panduan konteks arsitektur, konvensi kode, tooling, dan kebijakan pembaruan dokumentasi untuk AI coding agents.
 - Menambahkan `docs/task.md` berisi hasil audit kode dan roadmap pengembangan lengkap dalam format tabel terorganisir.
-- Konfigurasi deployment produksi ke Vercel (`https://toyheroes.vercel.app`) dan sinkronisasi repositori GitHub (`https://github.com/tamaproject360/toy-heroes.git`).
+- Konfigurasi deployment produksi ke Vercel (`https://toyheroes.vercel.app`) via `vercel.json` (MIME `.ktx2`/`.glb`/`.wasm` + cache immutable) dan sinkronisasi repositori GitHub (`https://github.com/tamaproject360/toy-heroes.git`).
 
 ---
 
