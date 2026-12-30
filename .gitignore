@@ -1,0 +1,10 @@
+node_modules/
+dist/
+release/
+art/
+output/
+.vercel/
+*.log
+*.blend1
+.DS_Store
+.vite/
